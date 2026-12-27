@@ -1,0 +1,22 @@
+KAndroid
+Copyright (c) 2026 Divyanshu Sinha
+Author: Divyanshu Sinha <divyanshu.sinha631@gmail.com>
+https://github.com/DivyanshuSinha136
+
+KAndroid, including its build tool, NDK, documentation and artwork, is released under the MIT License (see LICENSE).
+
+Included components
+-------------------
+* Smoke UI 2.1.0 (ndk/smoke), modified. MIT License, Copyright (c) Divyanshu Sinha.
+  See ndk/smoke/LICENSE.smoke_ui and ndk/smoke/MODIFICATIONS.md.
+* KTLS crypto sources (vendor/ktls). MIT License, Copyright (c) Divyanshu Sinha. See vendor/ktls/NOTICE.
+
+Third-party font data
+---------------------
+* Inter glyph outlines, (c) The Inter Project Authors, SIL Open Font License 1.1, https://rsms.me/inter
+* DejaVu Sans Mono (outlines and bitmap font), Bitstream Vera / DejaVu free licence.
+
+The MIT License above does not replace the licences of the third-party font data.
+
+Android is a trademark of Google LLC. Motorola is a trademark of its owner. KAndroid is not affiliated with or
+endorsed by either.

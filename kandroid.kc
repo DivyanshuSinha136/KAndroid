@@ -1,0 +1,4 @@
+// kandroid.kc -- public face of the installed KAndroid package: `import "kandroid.kc";` in an app resolves here when the package was
+// installed with `kcs install`.  (kandroid build normally adds the NDK to the include path itself; this only helps editors and
+// plain `kcs` runs.)
+import "ndk/kandroid.kc";

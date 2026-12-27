@@ -1,0 +1,28 @@
+# kcs project file for KAndroid itself -- builds the `kandroid` executable.
+#
+#   kcs build --release          ->  build/release/kandroid        (build\release\kandroid.exe on Windows)
+#   kcs install .                ->  puts the sources in the kcs package store (import "kandroid.kc" works for KingCobra apps)
+#   sh install.sh                ->  builds and installs the tool + NDK + templates (install.bat on Windows)
+#
+# An Android app project has its own kcs.toml (with an [android] table), see kandroid.toml.example and `kandroid new`.
+[package]
+name        = "kandroid"
+version     = "1.2.0"
+description = "KAndroid: a KingCobra NDK and build tool for native Android apps (Smoke UI, HAL, APK cooking)"
+authors     = ["Divyanshu Sinha"]
+license     = "MIT"
+repository  = "github.com/DivyanshuSinha136/KAndroid"
+entry       = "src/main.kc"
+kind        = "exe"
+
+[build]
+include = ["src"]
+out-dir = "build"
+
+[profile.debug]
+opt     = 0
+symbols = true
+
+[profile.release]
+opt     = 2
+symbols = false

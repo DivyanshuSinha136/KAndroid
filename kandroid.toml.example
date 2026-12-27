@@ -1,0 +1,13 @@
+# kandroid.toml -- OPTIONAL overlay.  Everything here can also live in kcs.toml; this file is read after kcs.toml, so it wins.
+# Use it for machine- or CI-specific settings you do not want in the project file.  Extra overlay: kandroid build --config ci.toml
+[android]
+abis = ["arm64-v8a", "x86_64"]
+
+[android.signing]
+key     = "release.key"
+subject = "My Company"
+
+[android.build]
+opt     = 2
+kcs     = "/opt/kcs/bin/kcs"
+defines = ["CI"]
